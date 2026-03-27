@@ -2,7 +2,7 @@
 
 Build a fully functional **Bundle Builder** in Shopify using **Metaobjects**, **Metafields**, and a few lines of custom code — no third-party app needed.
 
-[![Watch the Tutorial](https://img.youtube.com/vi/vm5PouhM9T0/maxresdefault.jpg)](https://www.youtube.com/watch?v=vm5PouhM9T0)
+![Final build image](https://img.youtube.com/vi/vm5PouhM9T0/maxresdefault.jpg)
 
 ---
 
